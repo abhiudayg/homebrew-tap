@@ -4,5 +4,11 @@
     "repo": "abhiudayg/anode",
     "formula": "Formula/anode.rb",
     "description": "Proof-of-Topology Bare-Metal Orchestrator for Unmodified Go Backends"
+  },
+  {
+    "name": "anvil",
+    "repo": "abhiudayg/anvil",
+    "formula": "Formula/anvil.rb",
+    "description": "Learn Go by building real tools and debugging them"
   }
 ]

@@ -18,6 +18,13 @@ brew install anode
 brew install abhiudayg/tap/anode
 ```
 
+### 2. Anvil — Learn Go by Building & Debugging
+Three real Go projects, 31 stages: each ships code with one deliberate bug for you to diagnose, explain, and fix.
+
+```bash
+brew install abhiudayg/tap/anvil
+```
+
 To install the latest development build from `main`:
 ```bash
 brew install --HEAD abhiudayg/tap/anode
@@ -28,12 +35,13 @@ brew install --HEAD abhiudayg/tap/anode
 | Formula | Description | Install Command |
 |---|---|---|
 | [`anode`](Formula/anode.rb) | Bare-metal Go orchestration engine & 4-Pillar Proof of Topology | `brew install abhiudayg/tap/anode` |
+| [`anvil`](Formula/anvil.rb) | Learn Go by building real tools and debugging them | `brew install abhiudayg/tap/anvil` |
 
 ## Updating
 
 ```bash
 brew update
-brew upgrade anode
+brew upgrade anode anvil
 ```
 
 ---
